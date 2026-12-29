@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DropHQ Auto — Educational Shorts Publishing Studio</title>
+  <style>
+    :root { --bg:#081220; --card:#102033; --accent:#2ee8a5; --accent2:#38bdf8; --text:#f1f5f9; --muted:#94a3b8; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: linear-gradient(160deg, var(--bg), #111c33); color: var(--text); min-height: 100vh; display: flex; flex-direction: column; }
+    .wrap { max-width: 860px; margin: 0 auto; padding: 56px 24px; flex: 1; }
+    .badge { display: inline-block; padding: 6px 14px; border-radius: 999px; background: rgba(46,232,165,0.14); color: var(--accent); font-weight: 700; font-size: 13px; letter-spacing: 0.06em; margin-bottom: 18px; }
+    h1 { font-size: 40px; line-height: 1.15; margin-bottom: 16px; }
+    p { color: var(--muted); line-height: 1.65; font-size: 17px; margin-bottom: 20px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin: 32px 0; }
+    .card { background: var(--card); border: 1px solid rgba(56,189,248,0.22); border-radius: 16px; padding: 22px; }
+    .card h3 { color: var(--accent2); font-size: 18px; margin-bottom: 8px; }
+    .card p { font-size: 14px; margin: 0; }
+    .links { margin-top: 36px; padding-top: 24px; border-top: 1px solid rgba(148,163,184,0.2); display: flex; gap: 24px; flex-wrap: wrap; }
+    a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <span class="badge">DROPHQ AUTO • CREATOR PUBLISHING TOOL</span>
+    <h1>DropHQ Auto</h1>
+    <p>
+      <strong>DropHQ Auto</strong> is an internal automated video publishing tool used exclusively by its creator
+      to generate and upload original short-form educational geography, logic, math, and chess quiz videos
+      to the creator's own YouTube channels via the official YouTube Data API v3.
+    </p>
+
+    <div class="grid">
+      <div class="card">
+        <h3>GeoDrop HQ</h3>
+        <p>Daily English geography, world border, capital, and country duel challenges (@geodrophq).</p>
+      </div>
+      <div class="card">
+        <h3>GeoDrop HQ TR</h3>
+        <p>Daily Turkish geography, map silhouette, and capital city challenges (@geodrophqtr).</p>
+      </div>
+      <div class="card">
+        <h3>PuzzleDrop HQ</h3>
+        <p>Daily English brain gym: matchstick puzzles, IQ patterns, and chess tactics (@puzzledrophq).</p>
+      </div>
+      <div class="card">
+        <h3>PuzzleDrop HQ TR</h3>
+        <p>Daily Turkish brain gym: matchstick puzzles, logic patterns, and chess tactics (@puzzledrophqtr).</p>
+      </div>
+    </div>
+
+    <p>
+      DropHQ Auto is not a public multi-user SaaS platform and does not collect, sell, or share personal data
+      from third-party users. All OAuth credentials are used strictly to upload creator-owned videos and inspect
+      channel performance metrics.
+    </p>
+
+    <div class="links">
+      <a href="./privacy.html">Privacy Policy</a>
+      <a href="./terms.html">Terms of Service</a>
+    </div>
+  </main>
+</body>
+</html>
